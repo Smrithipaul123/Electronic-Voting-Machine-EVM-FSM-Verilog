@@ -14,5 +14,8 @@ RTL design and self-checking testbench for a **6-candidate Electronic Voting Mac
 - `evm_fsm_tb.v` — Self-checking Verilog testbench
 
 ## Simulation Waveform
-*(Paste or drag-and-drop your Vivado waveform screenshot right here)*<img width="1247" height="581" alt="Screenshot 2026-08-30 195332" src="https://github.com/user-attachments/assets/34dec726-4b17-4026-a3c6-ece25c09d6e0" />
+*(Paste or drag-and-drop your Vivado waveform screenshot right here)*
+<img width="1247" height="581" alt="Screenshot 2026-08-30 195332" src="https://github.com/user-attachments/assets/34dec726-4b17-4026-a3c6-ece25c09d6e0" />
+
+## Schematic
 <img width="1257" height="550" alt="Screenshot 2026-08-30 194840" src="https://github.com/user-attachments/assets/40c1d4b8-8450-4ec6-913e-302472eb79e7" />
